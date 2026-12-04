@@ -1,1 +1,1 @@
-qbzzjbtt2qygt8v1kbtaga11fouqg7x5@hook.us2.make.com
+const WEBHOOK_URL = "https://hook.us2.make.com/3vee740upxx76lpcaodybb2nfq55zd14";
