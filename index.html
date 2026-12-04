@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Agente IA | Chat</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <main class="contenedor-agente">
+    
+    <!-- Encabezado -->
+    <header class="header-agente">
+      <div class="info-agente">
+        <div class="avatar-ia" aria-hidden="true">IA</div>
+        <div>
+          <h1>Agente IA</h1>
+          <p class="estado">En línea • Conectado</p>
+        </div>
+      </div>
+    </header>
+
+    <!-- Historial del chat -->
+    <section id="zonaDeChat" class="zona-de-chat" aria-live="polite">
+      <div class="mensaje agente">
+        <div class="burbuja">¡Hola! Soy tu agente de IA. Escribí tu consulta abajo para comenzar.</div>
+      </div>
+    </section>
+
+    <!-- Formulario de envío -->
+    <footer class="footer-chat">
+      <form id="formularioChat" class="formulario-chat">
+        <textarea 
+          id="mensajeInput" 
+          rows="1" 
+          maxlength="500" 
+          placeholder="Escribí tu mensaje acá..." 
+          required
+        ></textarea>
+        <button type="submit" id="botonEnviar" class="boton-enviar" aria-label="Enviar mensaje">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <line x1="22" y1="2" x2="11" y2="13"></line>
+            <polygon points="22 2 15 22 11 13 2 9 22 2"></polygon>
+          </svg>
+        </button>
+      </form>
+      <div class="barra-info">
+        <span class="atajo-teclado">Enter para enviar • Shift + Enter para salto de línea</span>
+        <span id="contadorCaracteres" class="contador-caracteres">0 / 500</span>
+      </div>
+    </footer>
+
+  </main>
+
+  <script src="config.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
